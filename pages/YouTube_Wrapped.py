@@ -44,6 +44,7 @@ with st.expander("How to take your history file from Google Takeout"):
 7. In "Destination", choose "send the download link via email" and **.zip** file
 8. Google emails a zip (can take minutes to days! please be patient and remember to come back here 😋)
 **No email? Go to [takeout.google.com/manage](https://takeout.google.com/manage)**
+**Don't have enough time? Download the demo file below then drop it in the box above to see how it works!**
 9. Unzip it and upload watch-history.json here
                 
 """)
