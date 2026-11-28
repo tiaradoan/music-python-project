@@ -1,20 +1,35 @@
 # Music Data Explorer
 Have you ever wondered which genres are the most popular, or couldn't find a song that matches your mood? This app explores a Spotify dataset of 114,000 songs across 114 genres. Pick a genre to see its top songs, or choose an energy level to find popular songs that match it.
 
-**Coming soon:** upload your own YouTube or Spotify history and see your personal stats.
+**New Feature:** Youtube Wrapped
 
 Live app: https://td-music-data.streamlit.app
 
+
 ## Features
+### Music Data Explorer
 - Pick a genre and see its 10 most popular songs
 - Bar chart of the 10 most popular genres
 - Energy slider to find popular songs that match your mood
+
+### YouTube Wrapped
+- Upload your own YouTube watch history (Google Takeout JSON), never saved or shared
+- No file? Download a demo file and try it in seconds
+- Pick a time range: all time, last month, 3 months, 6 months, or last year
+- See your top year, top month, and plays per month chart
+- Top 20 songs and top 20 channels
+- Song history: pick a song and see a line chart of when you played it
+- Trending: songs you played more last month than the month before
 
 ## Screenshots
 ![Table of full number of rows](images/table.png)
 ![Energy level slider with table](images/energy.png)
 ![Popularity chart](images/popularity.png)
 ![Chosen genres](images/genres.png)
+![Wrapped overview](images/Wrapped-Overview.png)
+![Wrapped top songs and top channels](images/Wrapped-Top.png)
+![Wrapped song history](images/Wrapped-History.png)
+![Wrapped trending](images/Wrapped-Trend.png)
 
 ## What I found
 - The most popular genre is Pop-film with average popularity of 59.3 out of 100 
