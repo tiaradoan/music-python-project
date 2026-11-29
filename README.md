@@ -36,6 +36,15 @@ Live app: https://td-music-data.streamlit.app
 - The fastest genre by tempo is drum and bass with about 155BPM, followed by happy (153BPM) and hard style (147BPM)
 - Happy genre scores less than sad genre in valence with 0.33 and 0.42, respectively
 
+## Limitations
+- The music filter only uses title keywords such as "Official" or "EP", so some songs are missed and some non-music videos are counted
+- Short keywords can match inside words (e.g."EP" inslide "Sleep")
+
+## What I would do next
+- Spotify history support
+- Click a row to see its song history
+- A custom theme and feedback form
+
 ## How to run it
 ```
 git clone https://github.com/tiaradoan/music-python-project.git
@@ -56,3 +65,7 @@ streamlit run app.py
 - Clean up, gather and analyze data using Pandas
 - Building a web app with Streamlit
 - Using Git and deploying
+- Clean messy data with regex
+- Working with dates such as monthly counts, time ranges, comparing two months (Trending)
+- Multipage Streamlit apps and file uploads
+- Generating fake test data with Python (random, json) to protect real user data
